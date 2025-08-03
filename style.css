@@ -1,0 +1,26 @@
+body {
+    background-color: rgb(156, 113, 196);
+    color: white;
+    font-family: "Playwrite AU QLD", cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+
+}
+    
+button {
+   background-color: rgb(108, 89, 117);
+   color: white;
+   font-family: "Playwrite AU QLD", cursive;
+    }
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display:block;
+}
+
